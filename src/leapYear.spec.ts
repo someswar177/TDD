@@ -9,4 +9,8 @@ describe('isLeapYear', () => {
   it('returns false when the year is not divisible by 4', () => {
     expect(isLeapYear(2001)).toBe(false);
   });
+
+  it('returns false when the year is divisible by 100, by 4 and not by 400', () => {
+    expect(isLeapYear(1700)).toBe(false);
+  });
 });
